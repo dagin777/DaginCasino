@@ -38,12 +38,15 @@ startBtn.addEventListener("click", function() {
     } else {
         slot3.textContent = "✖"
     }
-    if (slot1.textContent == slot2.textContent == slot3.textContent) {
+    if (
+        slot1.textContent === slot2.textContent &&
+        slot2.textContent === slot3.textContent
+    ) {
         if (slot1.textContent == "✖") {
             title.textContent = "You lost!"
         } else {
             title.textContent = "You won!"
-            frog.onplay()
+            frog.play()
         }
     } else {
         title.textContent = "You lost!"
