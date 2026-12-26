@@ -21,8 +21,9 @@ body {
     background-color: #19077c;
     margin: 2.5vw;
     display: flex;
-    justify-items: center;
+    justify-content: center;
     align-items: center;
+    padding: 0;
     text-align: center;
     color: white;
     padding-left: 9vw;
